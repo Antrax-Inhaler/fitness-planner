@@ -1,0 +1,44 @@
+﻿# ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+.vscode/
+*.swagger
+*.sqlite3
+appsettings.Development.json
+
+# Node.js
+fitnessplanner-client/node_modules/
+fitnessplanner-client/npm-debug.log*
+fitnessplanner-client/yarn-debug.log*
+fitnessplanner-client/yarn-error.log*
+fitnessplanner-client/.env
+fitnessplanner-client/.env.local
+fitnessplanner-client/.env.development.local
+fitnessplanner-client/.env.test.local
+fitnessplanner-client/.env.production.local
+fitnessplanner-client/build/
+fitnessplanner-client/.DS_Store
+fitnessplanner-client/coverage/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db

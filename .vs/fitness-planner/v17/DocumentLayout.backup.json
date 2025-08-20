@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\fitness-planner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\fitness-planner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\controllers\\workoutscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\controllers\\workoutscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|c:\\users\\acer\\source\\repos\\fitness-planner\\fitness-planner\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FF78E3AE-40A2-4BFB-AFB8-F9875FE0E47A}|fitness-planner\\fitness-planner.csproj|solutionrelative:fitness-planner\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Workout.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Models\\Workout.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Models\\Workout.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Models\\Workout.cs",
+              "RelativeToolTip": "fitness-planner\\Models\\Workout.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:36:21.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fitness-planner.csproj",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\fitness-planner.csproj",
+              "RelativeDocumentMoniker": "fitness-planner\\fitness-planner.csproj",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\fitness-planner.csproj",
+              "RelativeToolTip": "fitness-planner\\fitness-planner.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T13:41:06.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkoutsController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Controllers\\WorkoutsController.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Controllers\\WorkoutsController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Controllers\\WorkoutsController.cs",
+              "RelativeToolTip": "fitness-planner\\Controllers\\WorkoutsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:07:09.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Meal.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Models\\Meal.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Models\\Meal.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Models\\Meal.cs",
+              "RelativeToolTip": "fitness-planner\\Models\\Meal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:35:38.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Program.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Program.cs",
+              "RelativeToolTip": "fitness-planner\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:34:08.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MealsController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Controllers\\MealsController.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Controllers\\MealsController.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Controllers\\MealsController.cs",
+              "RelativeToolTip": "fitness-planner\\Controllers\\MealsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:38:37.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "fitness-planner\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "fitness-planner\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:36:44.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "fitness-planner\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\fitness-planner\\fitness-planner\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "fitness-planner\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-20T14:05:12.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
